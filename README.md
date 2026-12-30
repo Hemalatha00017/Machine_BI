@@ -236,3 +236,7 @@ python -m pytest
 ## Technology
 
 Python, pandas, Streamlit, Altair, openpyxl, Tkinter and PyInstaller.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Hemalatha00017.
